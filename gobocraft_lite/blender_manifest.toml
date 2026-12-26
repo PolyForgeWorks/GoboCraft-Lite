@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "polyforge_gobocraft_lite"
+version = "1.0.0"
+name = "PolyForge GoboCraft Lite"
+tagline = "Free 1-Click Procedural Animated Light Gobos for Blender EEVEE & Cycles"
+maintainer = "PolyForgeWorks <codesummer369@gmail.com>"
+type = "add-on"
+
+website = "https://polyforgeworks.gumroad.com/l/gobocraft-lite"
+
+tags = ["Lighting", "Render"]
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
