@@ -1,9 +1,9 @@
 schema_version = "1.0.0"
 
 id = "polyforge_gobocraft_lite"
-version = "1.0.0"
+version = "2.0.0"
 name = "PolyForge GoboCraft Lite"
-tagline = "Free 1-Click Procedural Animated Light Gobos for Blender EEVEE & Cycles"
+tagline = "Free multi-rig animated light gobos with 3D aim target & Kelvin"
 maintainer = "PolyForgeWorks <codesummer369@gmail.com>"
 type = "add-on"
 
