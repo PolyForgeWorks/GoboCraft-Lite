@@ -1,24 +1,37 @@
-# GoboCraft Lite — Free Procedural Animated Light Gobos for Blender 4.2 – 5.3+
+# GoboCraft Lite v2.0 (Free Blender 4.2 – 5.3+ Extension)
 
-![GoboCraft Lite Cover](assets/cover.png)
+Multi-rig procedural animated light Gobos for Blender 4.2 – 5.3+ (**EEVEE Next & Cycles**), now upgraded with **3D Aim-Target Empties**, **Physical Kelvin Temperature**, and **Cone-Matched Optics**.
 
-Turn flat Blender lighting into dramatic cinema in **1 click** — **100% FREE**, zero gigabyte image texture packs, and **infinite resolution** in BOTH real-time **EEVEE Next** & **Cycles**!
+![GoboCraft v2.0 Lighting Showcase](images/gobocraft_v2_qa_grid.png)
 
-## Key Features (100% Free, GPL-3.0)
-- **2 Procedural Animated Gobos**:
-  1. **Noir Venetian Blinds** — iconic film-noir horizontal window slats
-  2. **Swaying Forest Leaves** — organic dappled tree canopy with live wind animation!
-- **Works in BOTH EEVEE & Cycles**: Shadow-only procedural stencil projector (`visible_camera = False`, `DITHERED` transparent shadow support in Blender 5.3 EEVEE)
-- **Live N-Panel Controls**: Light Power, Color, Cone Angle, Shadow Softness, Pattern Scale, Openness/Density, Edge Sharpness, Rotation & Wind Speed
-- **1-Click Clean Remove**
+## What's New in v2.0.0
 
-## Installation (Blender 4.2 – 5.3+)
-1. Download **`polyforge_gobocraft_lite-1.0.0.zip`** from [**Releases**](https://github.com/PolyForgeWorks/GoboCraft-Lite/releases/latest) (also on [Gumroad](https://polyforgeworks.gumroad.com/l/gobocraft-lite) & [itch.io](https://polyforgeworks.itch.io/gobocraft-lite)).
-2. Open Blender → `Edit` → `Preferences` → `Get Extensions` → Top-right arrow (`v`) → **`Install from Disk...`**
-3. Select the `.zip` file, press **`N`** in the 3D Viewport → **`GoboCraft`** tab → click **Spawn / Apply Gobo**!
+- **Unlimited Multi-Rig Support**: Spawn multiple independent Gobo Spot Lights in the same scene (`+ New Rig`) and edit whichever rig is selected without overwriting your other lights.
+- **3D Aim-Target Control (`TRACK_TO` Constraint)**: Every Gobo spawns with a clean Aim Target Empty — drag it with `G` or click **Aim at Object / Cursor** to lock your beam onto any subject instantly.
+- **Physical Kelvin Color Temperature (`1800K – 10000K`)**: Switch between Candlelight, Tungsten (`3200K`), Daylight (`5600K`), and Cool Overcast (`8000K`) directly on your spot rig.
+- **Cone-Matched Stencil Optics**: The shadow-only projector stencil dynamically scales to fit the spotlight cone angle so patterns and custom images never clip or zoom unexpectedly.
+- **3 Free Procedural Gobos**: `Noir Venetian Blinds`, `Swaying Forest Leaves` (with live wind animation), and `Studio Loft Window`.
 
----
+## Free Lite vs. Pro v2.0
 
-## Upgrade to GoboCraft Pro (25% OFF for Lite Users — $14.25)
-Unlock **all 8 Procedural Animated Gobos** (Animated Pool Caustics, Rainy Night Glass, Studio Loft Window, Sci-Fi Industrial Grate, Tropical Palm Fronds, Cinema Light Ribbons) + **1-Click Volumetric God-Rays Box**:
-- [**Unlock GoboCraft Pro — $14.25 (25% OFF with code `GOBO25`)**](https://polyforgeworks.gumroad.com/l/gobocraft-pro/GOBO25)
+| Feature | **Lite v2.0 (Free, GPL-3.0)** | **Pro v2.0 ($14.25 w/ code `GOBO25`)** |
+| :--- | :---: | :---: |
+| Multi-Rig Support + 3D Aim-Target Empty (`Track To`) | Included | Included |
+| Physical Kelvin (`1800K–10000K`) & Cone-Matched Optics | Included | Included |
+| Procedural Animated Gobos | 3 Core Patterns | **12 Studio Patterns** (+**Full-Color Stained Glass**, **Optical Prism Rainbow**, Gothic Arch Window, Drifting Clouds, Pool Caustics, Rainy Night Glass, Sci-Fi Grate, Palm Fronds) |
+| Custom Full-Color PNG / Logo & Looping MP4 Video Projection | — | Included |
+| Non-Uniform X/Y Pattern Stretch + 1-Click Volumetric God-Rays Box | — | Included |
+
+- **Download Free Lite v2.0.0**: [Latest Release](https://github.com/PolyForgeWorks/GoboCraft-Lite/releases/latest)
+- **Upgrade to GoboCraft Pro v2.0 (25% OFF — `$14.25`)**: [Gumroad (`GOBO25`)](https://polyforgeworks.gumroad.com/l/gobocraft-pro/GOBO25)
+- **Live Interactive Showcase**: [polyforgeworks.github.io/#gobocraft](https://polyforgeworks.github.io/#gobocraft)
+
+## Installation
+
+1. Download `gobocraft-lite-2.0.0.zip` from [Releases](https://github.com/PolyForgeWorks/GoboCraft-Lite/releases/latest).
+2. In Blender 4.2 – 5.3+: `Edit -> Preferences -> Get Extensions -> Install from Disk...`
+3. Open **3D Viewport -> Sidebar (`N`) -> `GoboCraft`**.
+
+## Support & Bug Reports
+
+Report bugs on [GitHub Issues](https://github.com/PolyForgeWorks/GoboCraft-Lite/issues) or email `codesummer369@gmail.com`.
