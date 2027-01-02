@@ -1,5 +1,7 @@
 # GoboCraft Lite v2.0 (Free Blender 4.2 – 5.3+ Extension)
 
+![GoboCraft-Lite 2027 Showcase](images/gobocraft_2027_hero.jpg)
+
 Multi-rig procedural animated light Gobos for Blender 4.2 – 5.3+ (**EEVEE Next & Cycles**), now upgraded with **3D Aim-Target Empties**, **Physical Kelvin Temperature**, and **Cone-Matched Optics**.
 
 ![GoboCraft v2.0 Lighting Showcase](images/gobocraft_v2_qa_grid.png)
